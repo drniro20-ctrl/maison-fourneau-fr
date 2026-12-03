@@ -1,0 +1,167 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>Validation de Commande Sécurisée | Maison Fourneau</title>
+  <meta name="description" content="Finalisez votre commande Maison Fourneau en toute sécurité. Livraison Colissimo en France métropolitaine et paiement protégé 3D Secure.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Paiement chiffré SSL / TLS 256-bit • Service Client Lyon : 04 72 00 48 15</span>
+      <div class="topbar-links">
+        <a href="panier.html">Retour au panier</a>
+        <a href="cgv.html">CGV</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-logo-title">Maison Fourneau</span>
+        <span class="brand-logo-sub">Validation Sécurisée</span>
+      </a>
+      <div class="header-actions">
+        <a href="panier.html" class="btn btn-outline" style="padding:8px 16px; font-size:0.86rem;">Modifier le panier (<span data-cart-count>0</span>)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section" style="padding-top:32px;">
+    <div class="container" id="checkout-page-wrapper">
+      <h1 style="font-family:var(--font-serif); font-size:2.2rem; margin:0 0 28px;">Finaliser votre commande</h1>
+
+      <form id="checkout-form" class="cart-layout">
+        <div class="surface-card">
+          <h2 style="margin:0 0 18px; font-size:1.22rem;">1. Coordonnées &amp; Adresse de livraison (France)</h2>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="prenom">Prénom *</label>
+              <input type="text" id="prenom" name="prenom" class="form-control" required autocomplete="given-name">
+            </div>
+            <div class="form-group">
+              <label for="nom">Nom *</label>
+              <input type="text" id="nom" name="nom" class="form-control" required autocomplete="family-name">
+            </div>
+            <div class="form-group">
+              <label for="email">Adresse e-mail (pour la facture et le suivi) *</label>
+              <input type="email" id="email" name="email" class="form-control" required autocomplete="email">
+            </div>
+            <div class="form-group">
+              <label for="telephone">Téléphone mobile (notifications Colissimo) *</label>
+              <input type="tel" id="telephone" name="telephone" class="form-control" placeholder="06 12 34 56 78" required autocomplete="tel">
+            </div>
+            <div class="form-group full">
+              <label for="adresse">Numéro et nom de rue *</label>
+              <input type="text" id="adresse" name="adresse" class="form-control" placeholder="Ex : 18 Rue de la République" required autocomplete="street-address">
+            </div>
+            <div class="form-group full">
+              <label for="complement">Complément d'adresse (Bâtiment, étage, digicode — facultatif)</label>
+              <input type="text" id="complement" name="complement" class="form-control">
+            </div>
+            <div class="form-group">
+              <label for="cp">Code postal *</label>
+              <input type="text" id="cp" name="cp" pattern="[0-9]{5}" maxlength="5" class="form-control" placeholder="69002" required autocomplete="postal-code">
+            </div>
+            <div class="form-group">
+              <label for="ville">Ville *</label>
+              <input type="text" id="ville" name="ville" class="form-control" placeholder="Lyon" required autocomplete="address-level2">
+            </div>
+            <div class="form-group full">
+              <label for="pays">Pays de livraison *</label>
+              <select id="pays" name="pays" class="form-control" required>
+                <option value="FR" selected>France métropolitaine (Corse incluse)</option>
+              </select>
+            </div>
+          </div>
+
+          <h2 style="margin:28px 0 14px; font-size:1.22rem;">2. Mode d'expédition</h2>
+          <div style="border:1px solid var(--brand-primary); background:var(--bg-accent-soft); padding:14px 18px; border-radius:var(--radius-sm); margin-bottom:28px;">
+            <label style="display:flex; justify-content:space-between; align-items:center; font-weight:600; cursor:pointer;">
+              <span>
+                <input type="radio" name="shipping_method" checked>
+                Colissimo Domicile avec Suivi (Préparation 1–2 j. + Acheminement 2–4 j. ouvrés)
+              </span>
+              <span>4,90 € (Offert dès 75 €)</span>
+            </label>
+          </div>
+
+          <h2 style="margin:0 0 14px; font-size:1.22rem;">3. Moyen de paiement sécurisé</h2>
+          <p style="font-size:0.88rem; color:var(--text-muted); margin:0 0 14px;">
+            Transactions chiffrées SSL/TLS avec authentification bancaire 3D Secure. Aucune coordonnée bancaire n'est conservée sur nos serveurs.
+          </p>
+          <div class="payment-badges" style="margin-bottom:16px;">
+            <span class="pay-badge">CB — CARTE BANCAIRE</span>
+            <span class="pay-badge">VISA</span>
+            <span class="pay-badge">MASTERCARD</span>
+            <span class="pay-badge">APPLE PAY</span>
+          </div>
+
+          <div class="form-grid">
+            <div class="form-group full">
+              <label for="cc-num">Titulaire de la carte *</label>
+              <input type="text" id="cc-name" class="form-control" placeholder="Nom figurant sur la carte" required>
+            </div>
+            <div class="form-group full">
+              <label for="cc-number">Numéro de carte bancaire *</label>
+              <input type="text" id="cc-number" class="form-control" inputmode="numeric" placeholder="•••• •••• •••• ••••" maxlength="19" required>
+            </div>
+            <div class="form-group">
+              <label for="cc-exp">Date d'expiration (MM/AA) *</label>
+              <input type="text" id="cc-exp" class="form-control" placeholder="MM/AA" maxlength="5" required>
+            </div>
+            <div class="form-group">
+              <label for="cc-cvc">Cryptogramme visuel (CVC) *</label>
+              <input type="text" id="cc-cvc" class="form-control" inputmode="numeric" placeholder="•••" maxlength="4" required>
+            </div>
+          </div>
+
+          <div style="margin:20px 0; padding:14px; background:var(--bg-subtle); border-radius:var(--radius-sm); font-size:0.86rem;">
+            <label style="display:flex; gap:10px; align-items:flex-start; cursor:pointer;">
+              <input type="checkbox" required style="margin-top:4px;">
+              <span>
+                J'ai lu et j'accepte sans réserve les <a href="cgv.html" target="_blank" style="text-decoration:underline; font-weight:600;">Conditions Générales de Vente (CGV)</a> ainsi que la <a href="retours.html" target="_blank" style="text-decoration:underline; font-weight:600;">Politique de Retour (30 jours)</a>, et je reconnais que la validation entraîne une obligation de paiement. *
+              </span>
+            </label>
+          </div>
+
+          <!-- Mention obligatoire Loi Hamon (Art. L221-14 du Code de la consommation) -->
+          <button type="submit" class="btn btn-primary btn-block" style="font-size:1rem; padding:15px 24px;">
+            Commande avec obligation de paiement
+          </button>
+        </div>
+
+        <aside class="surface-card">
+          <h2 style="margin:0 0 16px; font-size:1.22rem;">Votre commande</h2>
+          <div id="checkout-summary-box"></div>
+          <div style="margin-top:20px; padding-top:16px; border-top:1px solid var(--border-color); font-size:0.83rem; color:var(--text-muted);">
+            <p style="margin:0 0 8px;"><strong>Vendeur :</strong> Maison Fourneau SAS (24 Rue des Artisans, 69002 Lyon, France)</p>
+            <p style="margin:0 0 8px;"><strong>Droit de rétractation :</strong> 30 jours à compter de la réception</p>
+            <p style="margin:0;"><strong>Assistance :</strong> 04 72 00 48 15 ou contact@maison-fourneau.fr</p>
+          </div>
+        </aside>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0; border:none;">
+        <span>© 2026 Maison Fourneau SAS — 24 Rue des Artisans, 69002 Lyon, France</span>
+        <span><a href="mentions-legales.html" style="text-decoration:underline;">Mentions Légales</a> • <a href="cgv.html" style="text-decoration:underline;">CGV</a> • <a href="retours.html" style="text-decoration:underline;">Retours</a> • <a href="confidentialite.html" style="text-decoration:underline;">Confidentialité</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/store.js"></script>
+</body>
+</html>

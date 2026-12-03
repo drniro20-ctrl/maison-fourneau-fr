@@ -1,0 +1,148 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:g="http://base.google.com/ns/1.0" version="2.0">
+  <channel>
+    <title>Maison Fourneau — Flux Produits France (EUR)</title>
+    <link>https://maison-fourneau-fr.vercel.app/</link>
+    <description>Catalogue des 5 ustensiles de cuisine durables Maison Fourneau expédiés en France métropolitaine.</description>
+
+    <!-- Produit 1 -->
+    <item>
+      <g:id>MF-COC-28</g:id>
+      <g:title>Cocotte Ovale en Fonte Émaillée 28 cm (4,7 L) - Vert Forêt Mat</g:title>
+      <g:description>Cocotte ovale en fonte émaillée épaisse de 28 cm (capacité 4,7 L pour 4 à 6 personnes). Couvercle à picots d'arrosage continu et bouton en acier inoxydable résistant jusqu'à 260 °C. Compatible tous feux dont induction et four.</g:description>
+      <g:link>https://maison-fourneau-fr.vercel.app/produits/cocotte-fonte-emaillee-28cm.html</g:link>
+      <g:image_link>https://maison-fourneau-fr.vercel.app/assets/images/cocotte-fonte-28cm.jpg</g:image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>89.00 EUR</g:price>
+      <g:brand>Maison Fourneau</g:brand>
+      <g:gtin>3760412890014</g:gtin>
+      <g:mpn>MF-COC-28</g:mpn>
+      <g:google_product_category>668</g:google_product_category>
+      <g:product_type>Cuisine &amp; Cuisson &gt; Cocottes en fonte</g:product_type>
+      <g:color>Vert forêt</g:color>
+      <g:material>Fonte émaillée</g:material>
+      <g:shipping>
+        <g:country>FR</g:country>
+        <g:service>Colissimo Suivi</g:service>
+        <g:price>0.00 EUR</g:price>
+        <g:min_handling_time>1</g:min_handling_time>
+        <g:max_handling_time>2</g:max_handling_time>
+        <g:min_transit_time>2</g:min_transit_time>
+        <g:max_transit_time>4</g:max_transit_time>
+      </g:shipping>
+    </item>
+
+    <!-- Produit 2 -->
+    <item>
+      <g:id>MF-PLN-40</g:id>
+      <g:title>Planche à Découper en Bois de Noyer Massif (40 × 28 × 3,5 cm)</g:title>
+      <g:description>Planche à découper épaisse réversible en bois de noyer massif certifié FSC (40 x 28 x 3,5 cm) avec rigole périphérique à jus et finition à l'huile minérale alimentaire.</g:description>
+      <g:link>https://maison-fourneau-fr.vercel.app/produits/planche-decouper-noyer-40cm.html</g:link>
+      <g:image_link>https://maison-fourneau-fr.vercel.app/assets/images/planche-noyer-40cm.jpg</g:image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>49.00 EUR</g:price>
+      <g:brand>Maison Fourneau</g:brand>
+      <g:gtin>3760412890021</g:gtin>
+      <g:mpn>MF-PLN-40</g:mpn>
+      <g:google_product_category>3902</g:google_product_category>
+      <g:product_type>Cuisine &amp; Préparation &gt; Planches à découper</g:product_type>
+      <g:color>Noyer naturel</g:color>
+      <g:material>Bois de noyer massif</g:material>
+      <g:shipping>
+        <g:country>FR</g:country>
+        <g:service>Colissimo Suivi</g:service>
+        <g:price>4.90 EUR</g:price>
+        <g:min_handling_time>1</g:min_handling_time>
+        <g:max_handling_time>2</g:max_handling_time>
+        <g:min_transit_time>2</g:min_transit_time>
+        <g:max_transit_time>4</g:max_transit_time>
+      </g:shipping>
+    </item>
+
+    <!-- Produit 3 -->
+    <item>
+      <g:id>MF-CTF-20</g:id>
+      <g:title>Couteau de Chef Forgé Acier Inoxydable 20 cm - Manche Bois d'Olivier</g:title>
+      <g:description>Couteau de chef polyvalent lame 20 cm forgée pleine soie en acier inoxydable X50CrMoV15 (56 HRC) avec mitre équilibrée et manche riveté en bois d'olivier naturel.</g:description>
+      <g:link>https://maison-fourneau-fr.vercel.app/produits/couteau-chef-forge-20cm.html</g:link>
+      <g:image_link>https://maison-fourneau-fr.vercel.app/assets/images/couteau-chef-20cm.jpg</g:image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>59.00 EUR</g:price>
+      <g:brand>Maison Fourneau</g:brand>
+      <g:gtin>3760412890038</g:gtin>
+      <g:mpn>MF-CTF-20</g:mpn>
+      <g:google_product_category>3948</g:google_product_category>
+      <g:product_type>Cuisine &amp; Coutellerie &gt; Couteaux de chef</g:product_type>
+      <g:color>Acier et bois d'olivier</g:color>
+      <g:material>Acier inoxydable et bois d'olivier</g:material>
+      <g:shipping>
+        <g:country>FR</g:country>
+        <g:service>Colissimo Suivi</g:service>
+        <g:price>4.90 EUR</g:price>
+        <g:min_handling_time>1</g:min_handling_time>
+        <g:max_handling_time>2</g:max_handling_time>
+        <g:min_transit_time>2</g:min_transit_time>
+        <g:max_transit_time>4</g:max_transit_time>
+      </g:shipping>
+    </item>
+
+    <!-- Produit 4 -->
+    <item>
+      <g:id>MF-POE-26</g:id>
+      <g:title>Poêle en Acier Inoxydable 3-Plis 26 cm - Sans Revêtement PFAS</g:title>
+      <g:description>Poêle de 26 cm en acier inoxydable 18/10 structure intégrale 3-plis (2,8 mm) sans aucun revêtement chimique (0 % PFAS, 0 % PTFE). Compatible tous feux dont induction et four.</g:description>
+      <g:link>https://maison-fourneau-fr.vercel.app/produits/poele-inox-multicouche-26cm.html</g:link>
+      <g:image_link>https://maison-fourneau-fr.vercel.app/assets/images/poele-inox-26cm.jpg</g:image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>69.00 EUR</g:price>
+      <g:brand>Maison Fourneau</g:brand>
+      <g:gtin>3760412890045</g:gtin>
+      <g:mpn>MF-POE-26</g:mpn>
+      <g:google_product_category>672</g:google_product_category>
+      <g:product_type>Cuisine &amp; Cuisson &gt; Poêles en acier inoxydable</g:product_type>
+      <g:color>Acier brossé</g:color>
+      <g:material>Acier inoxydable 18/10</g:material>
+      <g:shipping>
+        <g:country>FR</g:country>
+        <g:service>Colissimo Suivi</g:service>
+        <g:price>4.90 EUR</g:price>
+        <g:min_handling_time>1</g:min_handling_time>
+        <g:max_handling_time>2</g:max_handling_time>
+        <g:min_transit_time>2</g:min_transit_time>
+        <g:max_transit_time>4</g:max_transit_time>
+      </g:shipping>
+    </item>
+
+    <!-- Produit 5 -->
+    <item>
+      <g:id>MF-MLN-22</g:id>
+      <g:title>Duo Moulins à Poivre et Sel en Hêtre Français 22 cm - Broyeur Céramique</g:title>
+      <g:description>Coffret de 2 moulins manuels à poivre et sel hauteur 22 cm en bois de hêtre français certifié PEFC avec mécanisme en céramique réglable anti-corrosion.</g:description>
+      <g:link>https://maison-fourneau-fr.vercel.app/produits/duo-moulins-hetre-francais-22cm.html</g:link>
+      <g:image_link>https://maison-fourneau-fr.vercel.app/assets/images/duo-moulins-hetre-22cm.jpg</g:image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>39.00 EUR</g:price>
+      <g:brand>Maison Fourneau</g:brand>
+      <g:gtin>3760412890052</g:gtin>
+      <g:mpn>MF-MLN-22</g:mpn>
+      <g:google_product_category>3975</g:google_product_category>
+      <g:product_type>Arts de la Table &gt; Moulins à sel et poivre</g:product_type>
+      <g:color>Hêtre naturel et teinté</g:color>
+      <g:material>Bois de hêtre massif</g:material>
+      <g:shipping>
+        <g:country>FR</g:country>
+        <g:service>Colissimo Suivi</g:service>
+        <g:price>4.90 EUR</g:price>
+        <g:min_handling_time>1</g:min_handling_time>
+        <g:max_handling_time>2</g:max_handling_time>
+        <g:min_transit_time>2</g:min_transit_time>
+        <g:max_transit_time>4</g:max_transit_time>
+      </g:shipping>
+    </item>
+  </channel>
+</rss>

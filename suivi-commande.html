@@ -1,0 +1,99 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>Suivi de Commande Colissimo | Maison Fourneau</title>
+  <meta name="description" content="Consultez l'état d'avancement et le suivi Colissimo de votre commande Maison Fourneau.">
+  <link rel="canonical" href="https://maison-fourneau-fr.vercel.app/suivi-commande.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Livraison Colissimo Suivi en France métropolitaine (4,90 € • Offerte dès 75,00 € d'achat)</span>
+      <div class="topbar-links">
+        <a href="livraison.html">Livraison &amp; Délais</a>
+        <a href="retours.html">Retours 30 jours</a>
+        <a href="contact.html">Service Client : 04 72 00 48 15</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-logo-title">Maison Fourneau</span>
+        <span class="brand-logo-sub">Ustensiles de Cuisine • Lyon</span>
+      </a>
+      <nav class="main-nav" data-main-nav aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="boutique.html">Nos 5 Essentiels</a>
+        <a href="a-propos.html">Notre Atelier</a>
+        <a href="livraison.html">Livraison</a>
+        <a href="retours.html">Retours</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a href="panier.html" class="cart-btn">
+          <span>Panier</span>
+          <span class="cart-badge" data-cart-count>0</span>
+        </a>
+        <button type="button" class="mobile-menu-toggle" data-mobile-toggle aria-expanded="false" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="legal-page">
+    <div class="container">
+      <div class="legal-container" style="max-width:680px;">
+        <h1>Suivre ma commande</h1>
+        <p class="legal-updated">Expédition Colissimo Suivi depuis notre entrepôt de Lyon (69002)</p>
+        <p>
+          Dès la remise de votre colis au transporteur La Poste Colissimo (sous 1 à 2 jours ouvrés après validation de votre commande), un e-mail automatique contenant votre numéro de suivi à 13 caractères vous est adressé.
+        </p>
+
+        <form id="track-form" style="margin-top:24px;">
+          <div class="form-group">
+            <label for="order-num">Numéro de commande *</label>
+            <input type="text" id="order-num" class="form-control" placeholder="Ex : MF-FR-482910" required>
+          </div>
+          <div class="form-group">
+            <label for="order-email">Adresse e-mail utilisée lors de l'achat *</label>
+            <input type="email" id="order-email" class="form-control" placeholder="nom@exemple.fr" required>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Rechercher ma commande</button>
+        </form>
+
+        <div id="track-result" class="info-callout" style="display:none; margin-top:20px;"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0; border:none;">
+        <span>© 2026 Maison Fourneau SAS — 24 Rue des Artisans, 69002 Lyon, France</span>
+        <span><a href="mentions-legales.html" style="text-decoration:underline;">Mentions Légales</a> • <a href="livraison.html" style="text-decoration:underline;">Livraison</a> • <a href="retours.html" style="text-decoration:underline;">Retours</a> • <a href="contact.html" style="text-decoration:underline;">Contact</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/store.js"></script>
+  <script>
+    document.getElementById("track-form")?.addEventListener("submit", function (e) {
+      e.preventDefault();
+      const box = document.getElementById("track-result");
+      const ref = document.getElementById("order-num").value.trim();
+      box.style.display = "block";
+      box.innerHTML = "Aucune expédition archivée ne correspond encore à la référence <strong>" + ref.replace(/[<>&]/g, "") + "</strong> ou votre commande est en cours de préparation à Lyon (délai de 1 à 2 jours ouvrés). Pour toute assistance immédiate, contactez-nous au <strong>04 72 00 48 15</strong> ou à <strong>contact@maison-fourneau.fr</strong>.";
+    });
+  </script>
+</body>
+</html>

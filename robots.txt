@@ -1,0 +1,15 @@
+﻿User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: StoreBot-Google
+Allow: /
+
+User-agent: *
+Allow: /
+Disallow: /panier.html
+Disallow: /commande.html
+
+Sitemap: https://maison-fourneau-fr.vercel.app/sitemap.xml
